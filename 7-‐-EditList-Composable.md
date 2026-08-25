@@ -213,12 +213,8 @@ ListView
 
 ---
 
-## Preview da Tela
 
-Como a atividade envolve a implementação de uma nova interface, o Preview pode ser utilizado para validar visualmente os campos e a organização da tela antes da execução no aplicativo.
-
-
-### Execução no Emulador
+## Execução no Emulador
 
 Também pode ser registrado o funcionamento da tela no emulador.
 <img width="738" height="1599" alt="WhatsApp Image 2026-08-24 at 21 32 34" src="https://github.com/user-attachments/assets/bee7c501-78dd-438c-be59-e3e340763fc4" />
