@@ -1,1 +1,9 @@
-Welcome to the DevTITANS-Hands-On-Android-Grupo3 wiki!
+# Welcome to the Hands-On-Linux wiki!
+
+## Equipe
+
+- Aline Lima
+- Sophia Sales
+- Anderson
+- Isabele Nascimento
+- Miguel Castro
