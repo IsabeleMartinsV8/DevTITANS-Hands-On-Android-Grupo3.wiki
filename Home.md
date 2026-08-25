@@ -1,4 +1,4 @@
-# Welcome to the Hands-On-Linux wiki!
+# Welcome to the Hands-On-Android Grupo 3 wiki!
 
 ## Equipe
 
