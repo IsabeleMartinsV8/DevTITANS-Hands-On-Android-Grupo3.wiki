@@ -3,7 +3,7 @@
 ## Equipe
 
 - Aline Lima
-- Sophia Sales
 - Anderson
 - Isabele Nascimento
 - Miguel Castro
+- Sophia Sales
