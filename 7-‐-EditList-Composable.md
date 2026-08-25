@@ -218,6 +218,7 @@ ListView
 
 Também pode ser registrado o funcionamento da tela no emulador.
 <img width="738" height="1599" alt="WhatsApp Image 2026-08-24 at 21 32 34" src="https://github.com/user-attachments/assets/bee7c501-78dd-438c-be59-e3e340763fc4" />
+<img width="738" height="1599" alt="WhatsApp Image 2026-08-24 at 21 35 45" src="https://github.com/user-attachments/assets/34d36ed6-777a-484f-afe4-84f2b82192cc" />
 
 ---
 
